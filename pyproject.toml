@@ -1,0 +1,9 @@
+[project]
+name = "one-missing-square"
+version = "0.1.0"
+description = "This uses z3 to check if a thermo sudoku puzzle where one cell can be empty has a single solution"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "z3-solver>=4.15.1.0",
+]
