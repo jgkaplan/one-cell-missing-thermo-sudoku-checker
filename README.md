@@ -5,7 +5,7 @@ This uses z3 to check if a thermo sudoku puzzle where one cell can be empty has 
 Fill the grid with digits 1 - 6 such that
 
 1. No digit is repeated in a row, column, or box
-2. Digits on a thermometer ascend from the bulb to the tip
+2. Digits on a thermometer strictly increase from the bulb to the tip
 3. A single cell on the grid is empty
 
 # Usage
